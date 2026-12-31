@@ -1,0 +1,7 @@
+[
+  { "codigo": "AV101", "origen": "Santiago", "destino": "Lima", "salida": "08:30", "precio": 145000, "cupos": 12 },
+  { "codigo": "AV205", "origen": "Santiago", "destino": "Lima", "salida": "19:15", "precio": 118000, "cupos": 3 },
+  { "codigo": "AV310", "origen": "Santiago", "destino": "Buenos Aires", "salida": "10:00", "precio": 98000, "cupos": 20 },
+  { "codigo": "AV412", "origen": "Santiago", "destino": "Punta Arenas", "salida": "07:45", "precio": 76000, "cupos": 8 },
+  { "codigo": "AV102", "origen": "Lima", "destino": "Santiago", "salida": "14:20", "precio": 139000, "cupos": 15 }
+]
