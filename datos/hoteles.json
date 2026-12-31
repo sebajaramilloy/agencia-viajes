@@ -1,0 +1,6 @@
+[
+  { "nombre": "Hotel Costa Azul", "ciudad": "Lima", "precioNoche": 62000 },
+  { "nombre": "Hostal Miraflores Sur", "ciudad": "Lima", "precioNoche": 35000 },
+  { "nombre": "Hotel Río Plata", "ciudad": "Buenos Aires", "precioNoche": 54000 },
+  { "nombre": "Hotel Estrecho", "ciudad": "Punta Arenas", "precioNoche": 71000 }
+]
