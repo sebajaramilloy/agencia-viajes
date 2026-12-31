@@ -12,6 +12,18 @@
     <p>Vuelos y paquetes turísticos en línea</p>
   </header>
   <main>
+    <section id="vuelos">
+      <h2>Buscar vuelos</h2>
+      <form id="form-vuelos">
+        <label>Origen <input name="origen" placeholder="Santiago" required></label>
+        <label>Destino <input name="destino" placeholder="Lima" required></label>
+        <label>Fecha <input type="date" name="fecha" required></label>
+        <label>Pasajeros <input type="number" name="pasajeros" min="1" max="9" value="1" required></label>
+        <button type="submit">Buscar vuelos</button>
+      </form>
+      <div id="resultado-vuelos" aria-live="polite"></div>
+      <script src="js/vuelos.js" defer></script>
+    </section>
     <section id="hoteles">
       <h2>Buscar hoteles</h2>
       <form id="form-hoteles">
